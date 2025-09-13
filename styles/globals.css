@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: sans-serif;
+}
+input {
+  margin: 4px;
+  padding: 6px;
+}
+button {
+  margin: 4px;
+  padding: 6px;
+}
